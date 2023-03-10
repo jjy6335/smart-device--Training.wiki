@@ -1,4 +1,6 @@
-![smat-D1](![](https://user-images.githubusercontent.com/119030832/224245693-ade848f9-291f-44ee-bc79-4adbc1632cf7.png))
+
+https://user-images.githubusercontent.com/119030832/224247516-31c4bf44-523b-40f1-b9b0-df6a9ffaf65e.png
+
 
 
 
