@@ -11,5 +11,7 @@
 [**3. 보드매니저에서 ESP32 다운**]( )
 ![보드매니저에서 ESP32 검색 후 다운](https://user-images.githubusercontent.com/119030832/224673803-e4d3117a-5117-4b5e-884c-8d5a6ad5f368.png)
 
-**[3-2**]
-![툴->보드->ESP32->ESP32 Dev Module](https://user-images.githubusercontent.com/119030832/224676024-9cd28beb-d540-4565-bfce-f68900c75eb1.png)
+[**3-2**]
+툴->보드->ESP32->ESP32 Dev Module
+![](https://user-images.githubusercontent.com/119030832/224676024-9cd28beb-d540-4565-bfce-f68900c75eb1.png)
+
