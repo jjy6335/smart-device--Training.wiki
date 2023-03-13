@@ -8,16 +8,16 @@
 ![](https://user-images.githubusercontent.com/119030832/224671497-bad9c71e-76dc-4588-a46b-f7a60199979e.png)
 [URL넣고 확인](https://user-images.githubusercontent.com/119030832/224246483-a9e67066-a19e-4a5b-a12c-0d170f0c36c2.mp4)
 
-[**3. 보드매니저에서 ESP32 다운**]( )
+**3. 보드매니저에서 ESP32 다운**
 ![보드매니저에서 ESP32 검색 후 다운](https://user-images.githubusercontent.com/119030832/224673803-e4d3117a-5117-4b5e-884c-8d5a6ad5f368.png)
 
-[**3-2**]( )
+**3-2**
 툴->보드->ESP32->ESP32 Dev Module
 ![](https://user-images.githubusercontent.com/119030832/224676024-9cd28beb-d540-4565-bfce-f68900c75eb1.png)
 
 
 
-[****4. LED점멸****]( )
+****4. LED점멸****
 
 const int ledPin = 2;  // 내부 LED에 해당하는 핀 번호
 
