@@ -5,8 +5,9 @@
 파일-> 환경설정-> 추가 보드관리자 URL
 ![](https://user-images.githubusercontent.com/119030832/224671378-dc518855-7729-494a-b205-2e99e66e4cf2.png)
 ![](https://user-images.githubusercontent.com/119030832/224671497-bad9c71e-76dc-4588-a46b-f7a60199979e.png)
-[아래 URL넣고 확인](https://user-images.githubusercontent.com/119030832/224246483-a9e67066-a19e-4a5b-a12c-0d170f0c36c2.mp4)
+[URL넣고 확인](https://user-images.githubusercontent.com/119030832/224246483-a9e67066-a19e-4a5b-a12c-0d170f0c36c2.mp4)
 
-
+[3. 보드매니저에서 ESP32 다운]( )
+![보드매니저에서 ESP32 검색 후 다운](https://user-images.githubusercontent.com/119030832/224673803-e4d3117a-5117-4b5e-884c-8d5a6ad5f368.png)
 
 
