@@ -17,7 +17,7 @@
 
 
 
-atx[****4. LED점멸****]( )
+"atx"[****4. LED점멸****]( )
 
 const int ledPin = 2;  // 내부 LED에 해당하는 핀 번호
 
