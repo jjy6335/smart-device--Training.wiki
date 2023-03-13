@@ -17,7 +17,7 @@
 
 
 
-[****4. LED점멸****]( )
+atx[****4. LED점멸****]( )
 
 const int ledPin = 2;  // 내부 LED에 해당하는 핀 번호
 
@@ -45,5 +45,7 @@ void loop() {
 
 
 https://user-images.githubusercontent.com/119030832/224679385-3cf14233-d6ea-4bde-90f7-6524be2ddb0a.mp4
+
+
 
 
