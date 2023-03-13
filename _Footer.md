@@ -11,10 +11,25 @@
 [**3. 보드매니저에서 ESP32 다운**]( )
 ![보드매니저에서 ESP32 검색 후 다운](https://user-images.githubusercontent.com/119030832/224673803-e4d3117a-5117-4b5e-884c-8d5a6ad5f368.png)
 
-[** 3-2**]
+[**3-2**]( )
 툴->보드->ESP32->ESP32 Dev Module
 ![](https://user-images.githubusercontent.com/119030832/224676024-9cd28beb-d540-4565-bfce-f68900c75eb1.png)
+
 [****4. LED점멸****]( )
+
+const int ledPin = 2;  // 내부 LED에 해당하는 핀 번호
+
+void setup() {
+  pinMode(ledPin, OUTPUT);  // LED 핀을 출력 모드로 설정
+}
+
+void loop() {
+  digitalWrite(ledPin, HIGH);  // LED 켜기
+  delay(1000);                 // 1초 대기
+  digitalWrite(ledPin, LOW);   // LED 끄기
+  delay(1000);                 // 1초 대기
+}
+
 
 
 
