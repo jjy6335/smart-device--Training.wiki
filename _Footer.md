@@ -15,6 +15,8 @@
 툴->보드->ESP32->ESP32 Dev Module
 ![](https://user-images.githubusercontent.com/119030832/224676024-9cd28beb-d540-4565-bfce-f68900c75eb1.png)
 
+
+
 [****4. LED점멸****]( )
 
 const int ledPin = 2;  // 내부 LED에 해당하는 핀 번호
