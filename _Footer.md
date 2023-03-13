@@ -29,7 +29,12 @@ void loop() {
   digitalWrite(ledPin, LOW);   // LED 끄기
   delay(1000);                 // 1초 대기
 }
+ 
+
+코드를 친 다음  -> 버튼을 클릭
 
 
+
+https://user-images.githubusercontent.com/119030832/224679385-3cf14233-d6ea-4bde-90f7-6524be2ddb0a.mp4
 
 
