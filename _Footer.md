@@ -1,5 +1,5 @@
-
-https://user-images.githubusercontent.com/119030832/224247516-31c4bf44-523b-40f1-b9b0-df6a9ffaf65e.png
+[1. 아두이노 IDE 설치](https://www.arduino.cc/en/software)
+![](https://user-images.githubusercontent.com/119030832/224668037-9b7d7f30-3360-45af-863c-8b4176a6c5a7.png)
 
 
 
