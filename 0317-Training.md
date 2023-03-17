@@ -18,10 +18,13 @@ void setup() {
 void loop() {
   digitalWrite(ledPin, HIGH); 
  // LED 켜기
+
   delay(1000);                
  // 1초 대기
+
   digitalWrite(ledPin, LOW);  
  // LED 끄기
+
   delay(1000);               
   // 1초 대기
 }
