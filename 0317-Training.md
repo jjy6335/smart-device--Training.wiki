@@ -13,6 +13,7 @@ const int ledPin = 22;
 void setup() {
   pinMode(ledPin, OUTPUT); 
  // LED 핀을 출력 모드로 설정
+
 }
 
 void loop() {
@@ -27,4 +28,5 @@ void loop() {
 
   delay(1000);               
   // 1초 대기
+
 }
