@@ -1,11 +1,12 @@
 
-![외부 LED 점멸](https://user-images.githubusercontent.com/119030832/225858548-57b64591-2c80-4320-b029-119bd756dc30.jpg)
+## 외부 LED 점멸 
+(https://user-images.githubusercontent.com/119030832/225858548-57b64591-2c80-4320-b029-119bd756dc30.jpg)
 
-외부 LED 점멸
+
 
 https://user-images.githubusercontent.com/119030832/225856961-b028164e-2aa5-4ae7-9785-25735cb6180f.mp4
 
-**해당 코드**
+### 해당 코드
 
 const int ledPin = 22; 
  //  LED에 해당하는 핀 번호
