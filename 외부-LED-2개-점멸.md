@@ -1,6 +1,6 @@
-## 외부 LED 2개 점등
+## 외부 LED 2개 점멸
 
-### ESP32와 LED를 연결
+### 1.ESP32와 LED를 연결
 ![-](https://user-images.githubusercontent.com/119030832/227506177-205310b9-57d4-409d-ac89-2931c82261c7.jpg)
 
 ### 결과화면
