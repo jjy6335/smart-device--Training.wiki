@@ -16,6 +16,9 @@ https://user-images.githubusercontent.com/119030832/225856961-b028164e-2aa5-4ae7
 
 ### 3.해당 코드
 
+
+
+
 const int ledPin = 22; 
  //  LED에 해당하는 핀 번호
 
