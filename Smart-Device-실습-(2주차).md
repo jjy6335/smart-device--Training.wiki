@@ -1,4 +1,5 @@
- ### 1. 아두이노 IDE 설치 (https://www.arduino.cc/en/software)
+ ### 1. 아두이노 IDE 설치 
+(https://www.arduino.cc/en/software)
 ![](https://user-images.githubusercontent.com/119030832/224668037-9b7d7f30-3360-45af-863c-8b4176a6c5a7.png)
 
 ### 2. ESP32 연결
