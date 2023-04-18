@@ -1,7 +1,8 @@
  ### 1. 아두이노 IDE 설치 (https://www.arduino.cc/en/software)
 ![](https://user-images.githubusercontent.com/119030832/224668037-9b7d7f30-3360-45af-863c-8b4176a6c5a7.png)
 
-### 2. ESP32 연결(https://user-images.githubusercontent.com/119030832/224671378-dc518855-7729-494a-b205-2e99e66e4cf2.png)
+### 2. ESP32 연결
+(https://user-images.githubusercontent.com/119030832/224671378-dc518855-7729-494a-b205-2e99e66e4cf2.png)
 
 파일-> 환경설정-> 추가 보드관리자 URL
 
