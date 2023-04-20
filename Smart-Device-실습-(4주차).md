@@ -18,7 +18,7 @@
 ### ESP32와 LED를 연결
 ![-](https://user-images.githubusercontent.com/119030832/227506177-205310b9-57d4-409d-ac89-2931c82261c7.jpg)
 
-### 코드
+### IDE에 코드입력 후 Upload
     const int led1 = 22;
     const int led2 = 23;
 
