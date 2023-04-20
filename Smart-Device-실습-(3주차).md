@@ -3,6 +3,7 @@
 ## 외부 LED 점멸 
 외부 led는 긴 쪽이 (+) , 짧은 쪽이 (-) 이다.
 
+## ESP32 핀맵
 ![esp32 핀맵](https://user-images.githubusercontent.com/119030832/229001677-105b849e-07ea-4f3e-a667-231b5d8e67f7.jpg)
 
 ### 1.ESP32 LED 연결
