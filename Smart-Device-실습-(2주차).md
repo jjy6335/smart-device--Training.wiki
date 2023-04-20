@@ -1,4 +1,8 @@
- ### 1. 아두이노 IDE 설치 
+ 
+### ESP32개요
+* ESP8266에 비해 속도가 2배 정도 빨라졌고, GPIO가 17개에서 36개로 두 배 이상으로 늘어 났으며 Touch센서, 온도센서 기능들이 추가됨
+
+### 1. 아두이노 IDE 설치 
 (https://www.arduino.cc/en/software)
 ![](https://user-images.githubusercontent.com/119030832/224668037-9b7d7f30-3360-45af-863c-8b4176a6c5a7.png)
 
