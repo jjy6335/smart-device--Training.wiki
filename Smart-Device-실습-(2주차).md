@@ -48,6 +48,8 @@ URL넣고 확인
 
 **코드를 친 다음  -> 버튼을 클릭**
 
+https://user-images.githubusercontent.com/119030832/233298112-217e498b-4123-4f9a-a137-b8ff0be96f78.mp4
+
 
 
 
