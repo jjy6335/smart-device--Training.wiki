@@ -14,12 +14,7 @@
  발광 다이오드는 저항처럼 전류에 비례하게 흐르는 것이 아닌 일정한 전압강하가 일어난다.
 
 
-
-
-### 2. 점멸 확인
-https://user-images.githubusercontent.com/119030832/225856961-b028164e-2aa5-4ae7-9785-25735cb6180f.mp4
-
-### 3.해당 코드
+### 2.해당 코드
 
     const int ledPin = 22; 
      //  LED에 해당하는 핀 번호
@@ -44,6 +39,11 @@ https://user-images.githubusercontent.com/119030832/225856961-b028164e-2aa5-4ae7
       // 1초 대기
     
     }
+
+
+### 3. 점멸 확인
+https://user-images.githubusercontent.com/119030832/225856961-b028164e-2aa5-4ae7-9785-25735cb6180f.mp4
+
 
 
 
