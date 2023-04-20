@@ -50,6 +50,5 @@ URL넣고 확인
 
 
 
-https://user-images.githubusercontent.com/119030832/233286659-a622d27a-660a-4cf9-b307-170a92062423.mp4
 
 
