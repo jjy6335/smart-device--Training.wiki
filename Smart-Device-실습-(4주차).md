@@ -18,6 +18,24 @@
 ### 1.ESP32와 LED를 연결
 ![-](https://user-images.githubusercontent.com/119030832/227506177-205310b9-57d4-409d-ac89-2931c82261c7.jpg)
 
+### 코드
+    const int led1 = 22;
+    const int led2 = 23;
+
+    void setup() {
+      pinMode(led1, OUTPUT);
+      pinMode(led2, OUTPUT);
+    }
+    
+    void loop() {
+      digitalWrite(led1, HIGH);
+      digitalWrite(led2, LOW);
+      delay(1000);
+      digitalWrite(led1, LOW);
+      digitalWrite(led2, HIGH);
+      delay(1000);
+    }
+
 ### 결과화면
 https://user-images.githubusercontent.com/119030832/227506578-8b6dc8b0-53ab-41ee-95b7-e0871dd1e8bd.mp4
 
