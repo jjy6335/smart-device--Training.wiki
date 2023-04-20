@@ -5,6 +5,9 @@
 
 ## ESP32 핀맵
 ![esp32 핀맵](https://user-images.githubusercontent.com/119030832/229001677-105b849e-07ea-4f3e-a667-231b5d8e67f7.jpg)
+* ESP32는 다목적 마이크로컨트롤러로 GPIO 핀, 병렬입출력 인터페이스, 기능 핀으로 분류된다. 
+* GPIO 핀은 일반적인 입력과 출력용 핀, 병렬입출력 인터페이스는 외부 장치 제어용 핀, 기능 핀은 Wi-Fi, Bluetooth, I2C, SPI, UART, ADC 등의 기능을 수행하는 핀이다.
+*  ESP32는 아두이노 IDE에서 프로그래밍할 수 있으며, 각 핀의 기능과 역할을 이해하면 제대로 활용할 수 있다.
 
 ### 1.ESP32 LED 연결
 ![day2-2](https://user-images.githubusercontent.com/119030832/229001897-d9438163-9f03-474a-adf3-c2f833cbe588.jpg)
