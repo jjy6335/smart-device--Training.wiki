@@ -40,6 +40,21 @@ URL넣고 확인
       delay(1000);                 // 1초 대기
     
       digitalWrite(ledPin, LOW);   // LED 끄기
+        const int ledPin = 2;  // 내부 LED에 해당하는 핀 번호
+    
+    void setup() {
+    
+      pinMode(ledPin, OUTPUT);  // LED 핀을 출력 모드로 설정
+    
+    }
+
+    void loop() {
+    
+      digitalWrite(ledPin, HIGH);  // LED 켜기
+    
+      delay(1000);                 // 1초 대기
+    
+      digitalWrite(ledPin, LOW);   // LED 끄기
     
       delay(1000);                 // 1초 대기
     
@@ -48,7 +63,9 @@ URL넣고 확인
 
 **코드를 친 다음  -> 버튼을 클릭**
 
-https://user-images.githubusercontent.com/119030832/233298112-217e498b-4123-4f9a-a137-b8ff0be96f78.mp4
+
+
+https://user-images.githubusercontent.com/119030832/233301957-071cbb6e-5952-4c24-9c5c-9069bb51bf91.mp4
 
 
 
