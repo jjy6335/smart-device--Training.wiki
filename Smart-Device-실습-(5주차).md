@@ -1,5 +1,23 @@
 ##  DHT11을 읽어 LCD에 온습도 출력하기
+
+![5](https://user-images.githubusercontent.com/119030832/233523625-b3cb10c1-1e84-480b-9017-294bb383e841.jpg)
+* DHT11 센서는 습도와 온도 측정값을 디지털 신호로 출력한다.
+* DHT11은 3핀 구성으로, VCC, 데이터, GND핀이 있다.
+* VCC 핀: 전원 공급 핀, 5V 핀에 연결
+* 데이터 핀: 데이터(센서에서 출력되는 신호) 핀, 디지털 입력 핀(13번)에 연결
+* GND 핀: 접지 핀, GND 핀에 연결
+
+
+![5-1](https://user-images.githubusercontent.com/119030832/233523832-bff46e2c-2e87-447a-a0d9-15accb656fbc.jpg)
+* LCD는 Liquid Crystal Display의 약자로 액정 표시장치를 의미한다. 
+* 뒷면에 빛을 내는 백라이트를 배치하고 앞면에 액정을 두어 전기신호에 따라 빛을 통과시켜 문자나 숫자등을 표시한다.
+
+
+
+
+
 ## 실습 1) DHT11을 읽어 온습도를 시리얼 모니터에 출력하기
+
 ###  esp32 LED 연결
 아래와 같이 esp32와 DHT11을 연결
 
