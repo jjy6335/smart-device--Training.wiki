@@ -64,3 +64,31 @@ http://nodejs.org/en에서 "18.16.0 version"을 다운로드
 ![8-8](https://user-images.githubusercontent.com/119030832/233626438-c6fc00b8-1a4b-43a6-96b0-01a01256b283.png)
 
 
+## 문제 및 해결
+### 1.문제
+* 접속하고 id에 admin, pw에 아까 설정한 password를 넣고 실행하는데에 있어서 password를 까먹음
+
+### 2.해결방법
+> node-red, admin계정을 활성화 하는 방법
+admin계정을 로그인을 강제로하려면, 두 가지 작업이 필요하다.
+* '해쉬 패스워드'를 생성하기
+* 사용자 로그인 기능을 활성화하기(settings.js 파일을 수정)
+
+> 1. admin계정의 hash password 생성하기
+* node-red 커맨드에 해쉬 패스워드 생성 기능이 들어있다.
+    * node-red admin hash-pw  명령어 실행
+
+### 실행결과
+![8-9](https://user-images.githubusercontent.com/119030832/233648610-3a8d9f72-8a4a-4b39-92e7-2fdbd96d1f38.jpg)
+
+> 2. Id/Pw 로그인 활성화하기 위해, 설정파일 수정
+* C:\Users(사용자 이름).node-red\settings.js파일
+* adminAuth를 찾아 주석을 제거
+* password 항목에, 위에서 생성한 hash패스워드 붙여넣기 
+![hash](https://user-images.githubusercontent.com/119030832/233649813-04cbfbc2-a480-484e-be8d-87e28efc7b79.png)
+
+> 3. node-red 재시작
+
+
+
+
