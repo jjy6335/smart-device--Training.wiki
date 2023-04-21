@@ -46,7 +46,21 @@ http://nodejs.org/en에서 "18.16.0 version"을 다운로드
 
 ### 8. 왼쪽 사이드 바에서 inject와 debug를 가져와 연결
 
+![8-5](https://user-images.githubusercontent.com/119030832/233625561-a111b4f3-bb54-4797-94bc-0325d279abe0.png)
 
+* 타임스템프(inject)를 클릭하여 timestamp를 string으로 변경
+*  Hello World!를 입력한 뒤 우측 상단 배포 버튼을 클릭
+* 배포가 완료되면 Helloworld 옆에 있는 버튼을 눌러 debug에서 "Hello World!"가 잘 출력 되는지 확인
 
+### 9.간단한 차트와 슬라이더 제작해보기
+
+![8-6](https://user-images.githubusercontent.com/119030832/233626084-bdc3c46d-5fa0-42d2-9f80-52481dae50b2.png)
+
+* 우측상단 메뉴 -> 팔렛트 관리 클릭 후 검색창에 dash라고 입력한 뒤 표시 된 dashboard를 다운로드
+
+![8-7](https://user-images.githubusercontent.com/119030832/233626236-2c4b9d9b-45ea-4d92-8a70-26cb22b0e8f2.png)
+
+### 10. 좌측에서 slider와 gauge를 가져와 연결하고 기본 설정으로 완료한 뒤 배포
+![8-8](https://user-images.githubusercontent.com/119030832/233626438-c6fc00b8-1a4b-43a6-96b0-01a01256b283.png)
 
 
