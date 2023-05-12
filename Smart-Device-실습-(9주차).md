@@ -12,4 +12,9 @@ https://thingspeak.com/
 ### 5. 아두이노 IDE 라이브러리 매니저에서 ThingSpeak by~를 설치
 ![9-3](https://github.com/jjy6335/smart-device--Training/assets/119030832/24816af0-09ba-4a7c-aa94-ca039849ae5c)
 
-### 6. 
+### 6. 아두이노 IDE에 코드 입력 후 Upload
+![9-4](https://github.com/jjy6335/smart-device--Training/assets/119030832/b6fbd0b6-60fb-4564-8abc-4129b4037864)
+
+### 7. Upload 후 ThingSpeak Field1에서 출력 결과 확인
+![9-5](https://github.com/jjy6335/smart-device--Training/assets/119030832/752a6e47-6904-4138-9248-9c6261b5343d)
+
