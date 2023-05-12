@@ -13,7 +13,7 @@ https://thingspeak.com/
 ![9-3](https://github.com/jjy6335/smart-device--Training/assets/119030832/24816af0-09ba-4a7c-aa94-ca039849ae5c)
 
 ### 6. 아두이노 IDE에 코드 입력 후 Upload
-![9-4](https://github.com/jjy6335/smart-device--Training/assets/119030832/45e6a9cd-e3b4-47fa-b8c2-ff48e7e0a386)
+![9-4](https://github.com/jjy6335/smart-device--Training/assets/119030832/cd52056d-e337-4bcb-ac43-e167dacb27e4)
 
 
 ### 7. Upload 후 ThingSpeak Field1에서 출력 결과 확인
